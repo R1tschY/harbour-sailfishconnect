@@ -308,7 +308,6 @@ int main(int argc, char *argv[])
     // UI
     //KeyboardLayoutProvider keyboardLayoutProvider;
     UI ui(options.daemonMode);
-    ui.showMainWindow();
     if (!options.daemonMode)
         ui.showMainWindow();
 

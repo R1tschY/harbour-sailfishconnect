@@ -56,6 +56,11 @@ UI::UI(bool daemonMode, QObject *parent)
     , m_keyboardLayoutProvider(new KeyboardLayoutProvider(this))
     , m_daemonMode(daemonMode)
 {
+    if (m_daemonMode) {
+        // The service must keep running without a window.
+        qGuiApp->setQuitOnLastWindowClosed(false);
+    }
+
     m_settings.beginGroup(QStringLiteral("UI"));
 
     auto sessionBus = QDBusConnection::sessionBus();
@@ -192,7 +197,9 @@ void UI::setRunInBackground(bool value)
     m_settings.setValue(QStringLiteral("runInBackground"), value);
     m_settings.sync();
 
-    qGuiApp->setQuitOnLastWindowClosed(!value);
+    if (!m_daemonMode) {
+        qGuiApp->setQuitOnLastWindowClosed(!value);
+    }
 
 #ifndef BUILD_FOR_HARBOUR
     QProcess* systemctl = new QProcess(this);
@@ -219,7 +226,7 @@ QVariant UI::openDevicePageDbusAction(const QString &deviceId)
 
 bool UI::eventFilter(QObject* watched, QEvent* event)
 {
-    if (event->type() == QEvent::Close && !m_runInBackground) {
+    if (event->type() == QEvent::Close && !m_daemonMode && !m_runInBackground) {
         quit();
     }
 

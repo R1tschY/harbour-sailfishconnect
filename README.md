@@ -26,6 +26,9 @@
 * Openrepos: https://openrepos.net/content/r1tschy/sailfish-connect
 * Harbour: *in the future* (when app is stable)
 
+Some plugins need a device-side permission or service (contacts database,
+oFono for SMS): see [doc/device-setup.md](doc/device-setup.md).
+
 ## KDE Connect Clients
 
 * [KDE Connect KDE](https://github.com/KDE/kdeconnect-kde): Desktop client mainly written for KDE
@@ -86,7 +89,12 @@ ConnectivityReport | :o: | Share connectivity report
 
 ## Known Issues
 
-* LAN: A connection through USB-Ethernet and develeper mode is not possible.
+* LAN: A connection through USB-Ethernet and developer mode is not possible.
+* LAN: Nothing is encrypted. The SFTP password and the pairing packets travel
+  in clear text on the local network.
+* Presenter: the pointer overlay of the desktop client is a full screen
+  translucent window; on some NVIDIA setups each appearance makes the screen
+  flicker black for a moment. This comes from the desktop side.
 
 ## Credits
 

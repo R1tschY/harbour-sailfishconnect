@@ -46,7 +46,7 @@ MousePad | :heavy_check_mark: | :computer_mouse: Create mouse input from your ph
 Share | :heavy_check_mark: | Send and receive files, text and URLs.
 Telephony | :heavy_check_mark: | :telephone_receiver: Share call status (incoming or active) with your computer.
 RemoteKeyboard | :heavy_check_mark: | :keyboard: Create keyboard input from your phone.
-SendNotifications | :construction: | Share notifications of your phone.
+SendNotifications | :heavy_check_mark: | Share notifications of your phone (enabled by default).
 RunCommand | :heavy_check_mark: | Run user-defined commands on your computer.
 RemoteCommands | :heavy_check_mark: | Let user-defined commands run on your phone.
 RemoteSystemVolume | :heavy_check_mark: | :sound: Control system volume of your computer.

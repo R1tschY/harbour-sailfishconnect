@@ -55,7 +55,7 @@ Contacts | :o: | :busts_in_silhouette: Share contacts with your computer.
 Sftp | :o: | :open_file_folder: Provide access to local files from your computer.
 FindThisDevice | :o: | :vibration_mode: Make finding your phone easier.
 SystemVolume | :o: | :sound: Share control of system volume of your phone.
-ReceiseNotifications | :o: | Receive notifications of your computer.
+ReceiveNotifications | :heavy_check_mark: | Receive notifications of your computer.
 MprisReceiver | :o: | :play_or_pause_button: Share multimedia player control with your computer.
 Presenter | :o: | Use device to control presentation
 ConnectivityReport | :o: | Share connectivity report

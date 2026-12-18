@@ -51,7 +51,7 @@ RunCommand | :heavy_check_mark: | Run user-defined commands on your computer.
 RemoteCommands | :heavy_check_mark: | Let user-defined commands run on your phone.
 RemoteSystemVolume | :heavy_check_mark: | :sound: Control system volume of your computer.
 SMS | :o: | :speech_balloon: Send SMS messages and read SMS history from your computer.
-Contacts | :o: | :busts_in_silhouette: Share contacts with your computer.
+Contacts | :heavy_check_mark: | :busts_in_silhouette: Share contacts with your computer (the daemon needs the privileged group).
 Sftp | :o: | :open_file_folder: Provide access to local files from your computer.
 FindThisDevice | :o: | :vibration_mode: Make finding your phone easier.
 SystemVolume | :o: | :sound: Share control of system volume of your phone.

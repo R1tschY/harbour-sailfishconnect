@@ -41,6 +41,7 @@ add_static_plugins_lib(
 #    Telepathy
     Telephony
     SftpServer
+    Presenter
 )
 
 # plugin clients

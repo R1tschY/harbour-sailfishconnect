@@ -58,7 +58,7 @@ SystemVolume | :o: | :sound: Share control of system volume of your phone.
 ReceiseNotifications | :o: | Receive notifications of your computer.
 MprisReceiver | :o: | :play_or_pause_button: Share multimedia player control with your computer.
 Presenter | :o: | Use device to control presentation
-ConnectivityReport | :o: | Share connectivity report
+ConnectivityReport | :heavy_check_mark: | Share connectivity report
 
 ### Core
 * Pairing
